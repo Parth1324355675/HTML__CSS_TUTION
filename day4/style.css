@@ -1,0 +1,76 @@
+
+
+.box{
+
+    background-image: url("https://media.istockphoto.com/id/1403500817/photo/the-craggies-in-the-blue-ridge-mountains.jpg?s=612x612&w=0&k=20&c=N-pGA8OClRVDzRfj_9AqANnOaDS3devZWwrQNwZuDSk=");
+     
+    
+    background-repeat: no-repeat;
+    /* background-repeat: repeat-x; */
+    /* background-repeat: repeat-y; */
+
+    background-size:cover;
+    /* background-size: contain; */
+    border: 2px solid black;
+    width: 400px;
+
+}
+
+.gap{
+    margin: 100px;
+}
+
+#box1{
+    background-color: red;
+}
+
+.red{
+    background-color: red;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.blue{
+    background-color: blue;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#box1{
+    background-color: pink;
+}
+
+
+
+
+/* 🔹 background-size: cover
+Image fills the whole container
+Keeps aspect ratio (no stretching)
+Some part of image may be cut (cropped)
+
+👉 Think: “fill everything, even if some part is lost”
+
+Example:
+background-size: cover;
+
+🔹 background-size: contain
+Image fits completely inside container
+Keeps aspect ratio
+No cropping
+But may leave empty space (gap)
+
+👉 Think: “show full image, even if space is left”
+
+Example:
+background-size: contain;
+
+
+🔹 Easy Comparison
+Feature	        cover	contain
+Fill container	✅ Yes	❌ No
+Crop image	    ✅ Yes	❌ No
+Empty space	    ❌ No	✅ Yes
+Full image visible❌ No	✅ Yes
+
+
+ */

@@ -1,0 +1,32 @@
+
+/* Descendent selector */
+/* .grandParent h1{
+    background-color: red;
+} */
+
+
+/* Direct Child Selector */
+/* .grandParent > h1{
+    background-color: red;
+} */
+
+
+/* Adjacent selector */
+
+/* h1+p{
+    background-color: aqua;
+} */
+
+
+/* p+h2{
+    background-color: pink;
+} */
+
+
+
+/* General sibling selector  */
+/* ~  - tild */
+
+/* h1~p{
+    background-color: blue;
+} */

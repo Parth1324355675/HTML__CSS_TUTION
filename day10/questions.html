@@ -1,0 +1,191 @@
+<!-- 1. nth-child(even)
+
+Question:
+Create 6 <div> elements. Apply a gray background color to even-numbered divs.
+
+2. #id :nth-child()
+
+Question:
+Create a <div id="box"> containing 5 <p> elements. Change the background color of the second paragraph.
+
+3. .class:nth-child(even)
+
+Question:
+Create 8 <div> elements with class card. Apply a blue background to even-positioned cards.
+
+4. :first-child and :last-child
+
+Question:
+Create an unordered list with 5 items. Make the first item red and the last item green.
+
+5. :lang()
+
+Question:
+Create two paragraphs: one with lang="en" and one with lang="fr". Change the text color of the French paragraph.
+
+6. Attribute Selector [alt="value"]
+
+Question:
+Add an image with alt="profile". Set its width to 150px using CSS.
+
+7. Table + nth-child(even)
+
+Question:
+Create a table with at least 5 rows. Apply a different background color to even rows. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        /* 1 */
+        /* div:nth-child(even){
+            background-color: rgb(174, 173, 173);
+        } */
+        
+        /* 2 */
+
+        #box :nth-child(even){
+            background-color: aqua;
+
+        }
+
+
+        /* 3 */
+        /* .card:nth-child(odd){
+            background-color: lightblue;
+        } */
+        div .card:nth-child(odd){
+            background-color: lightblue;
+        }
+
+        /* 4 */
+
+        ul :first-child{
+            background-color: red;
+        }
+
+        ul :last-child{
+            background-color: aquamarine;
+        }
+
+        p:lang(fr){
+            color: lightgreen;
+
+        }
+
+        /* 6 */
+
+        [alt="profile"]{
+            width:150px;
+        }
+
+        /* 7 */
+
+        table,td,th{
+            border: 2px solid black;
+            border-collapse: collapse;
+            margin-top: 30px;
+        }
+
+        tr:nth-child(even){
+            background-color: gray;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- <div class="box">Hello
+        <h2>Man</h2>
+    </div>
+
+    
+    <div class="container">Hi</div>
+    <div class="b">Boy</div>
+    <div class="c">Girl</div>
+    <div class="e">P</div>
+    <div class="f">A</div> -->
+
+    <!-- 2 -->
+    <div id="box">
+        <p>lorem</p>
+        <p>lorem</p>
+        <p>lorem</p>
+        <p>lorem</p>
+        <p>lorem</p>
+        <p>lorem</p>
+    </div>
+
+
+    <!-- It select body as a parent and then checks whethere the elemnt is even number  -->
+
+    <!-- <div class="card">Books</div>
+    <div class="card">Books</div>
+    <div class="card">Books</div>
+    <div class="card">Books</div>
+    <div class="card">Books</div>
+    <div class="card">Books</div>
+    <div class="card">Books</div>
+    <div class="card">Books</div> -->
+    <div>
+
+        <div class="card">Books</div>
+        <div class="card">Books</div>
+        <div class="card">Books</div>
+        <div class="card">Books</div>
+        <div class="card">Books</div>
+        <div class="card">Books</div>
+        <div class="card">Books</div>
+        <div class="card">Books</div>
+    </div>
+
+
+    <ul>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+        <li>4</li>
+        <li>5</li>
+    </ul>
+
+    <img src="https://t3.ftcdn.net/jpg/09/85/34/06/360_F_985340695_QgDTpZpxMkkNjEjgGEip08y36wbNLUO3.jpg" alt="profile">
+
+    <p lang="en" title="Hi">My name is Parth</p>
+    <p lang="fr" title="Hello">My age is 22.</p>
+
+
+    <table>
+        <tr>
+            <th>Sno</th>
+            <th>Name</th>
+            <th>Class</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>P</td>
+            <td>A</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>D</td>
+            <td>A</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>G</td>
+            <td>A</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>H</td>
+            <td>A</td>
+        </tr>
+        
+    </table>
+
+</body>
+</html>

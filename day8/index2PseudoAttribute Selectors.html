@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Attribute selectors</title>
+    <style>
+        /* [title]{
+            background-color: red;
+        }  */
+
+        div {
+            width: 90px;
+            height: 90px;
+            margin-top: 20px;
+            border: 2px solid black;
+        }
+
+
+        /* <!-- simple attribute selector  --> */ 
+        /* [src]{
+            background-color: red;
+        } */
+        
+
+
+
+        /* exact value selector  */
+
+        /* [class="red"]{
+            background-color: red;
+        } */
+
+
+
+        /* content word selector  */
+
+        /* [class~="red"]{
+            background-color: red;
+
+        } */
+
+        /* starts with  */
+
+        /* [class^="red"]{
+            background-color: red;
+        } */
+
+        /* ends with  */
+
+        /* [class$="red"]{
+            background-color: red;
+        } */
+
+        /* contains substring */
+
+        [class*="red"]{
+    background-color: red;}
+
+        /* div:hover{
+            background-color: red;
+            font-size: 40px;
+            font-weight: 900;
+            color: blue;
+        } */
+
+    </style>
+</head>
+<body>
+    <h1 title="Parth" src="">My name is Parth Arora.</h1>
+    <div class="red">
+
+    </div>
+    <div class="red blue">
+
+    </div>
+    <div class="blue red">
+
+    </div>
+    <div class="bluered">
+
+    </div>
+    <div class="redblue">
+
+    </div>
+    <div class="blueredblue">
+
+    </div>
+
+
+    <!-- hover  -->
+
+    <div>
+        <p>hii</p>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!-- 1. WAP to change button color smoothly on hover using `transition`.
+
+2. WAP to zoom an image on hover using `transition` and `transform: scale()`.
+
+3. WAP to move a box left to right using `@keyframes` animation.
+
+4. WAP to create a bouncing ball animation using `animation`.
+
+5. WAP to create a rotating loader using CSS animation. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        .but button{
+            color: black;
+            background-color: white;
+            padding: 10px 15px;
+            /* transition: translate; */
+            transition-duration: 2s;
+            /* transition-timing-function: ease-in-out; */
+        }
+
+        button:hover{
+            color: white;
+            background-color: black;
+            /* translate: 50px 50px; */
+            transform: scale(2);
+        }
+
+        .imag img{
+            width: 200px;
+            height: 200px;
+            margin: 100px;
+            transition-duration: 2s;
+            /* border: 5px solid purple; */
+        }
+
+        .imag img:hover{
+            transform: scale(1.5);
+
+        }
+
+        .box{
+            height: 100px;
+            width: 100px;background-color: aqua;
+            animation: move;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+
+        @keyframes move{
+            from{
+                translate: 100px;
+
+            }
+
+            to{
+                translate: 500px ;
+
+            }
+        }
+
+        .ball{
+            height: 100px;
+            width: 100px;
+            border-radius: 100px;
+            background-color: rebeccapurple;
+            animation: bounce;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+
+        }
+        @keyframes bounce{
+            from{
+                translate: 0px 100px;
+
+            }
+
+            to{
+                translate: 0px 500px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="but">
+        <button>Submit</button>
+    
+    </div>
+    <div class="imag">
+        <img src="https://www.w3schools.com/w3images/mac.jpg" alt="">
+
+    </div>
+
+    <div class="box"></div>
+
+    <div class="ball"></div>
+    
+</body>
+</html>

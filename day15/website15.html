@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="./style15.css">
+
+    <!-- <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        .container {
+            display: flex;
+            /* justify-content: ; */
+            width: 100%;
+        }
+
+        .part1 {
+            width: 20%;
+            /* border: 2px solid green; */
+            /* margin: 0px  auto; */
+            /* display: flex;
+            flex-direction: column;
+            align-items: center; */
+
+
+            position: fixed;
+
+
+
+        }
+
+        .right{
+            /* border: 2px solid red; */
+            width: 80%;
+            margin-left: 20%;
+
+        }
+
+        .right h1{
+            margin-top: 30px;
+        }
+        
+        .right ul a{
+
+            display: inline-block;
+            text-decoration: none;
+            color: black;
+            width: 100%;
+            padding: 10px
+
+        }
+
+
+        
+
+        .right a:hover{
+            background-color: lightgray;
+            
+        }
+
+        .right li{
+            margin-top: 20px;
+            list-style-type: none;
+
+        }
+
+        #end{
+            margin-bottom: 40px;
+        }
+
+
+
+        .dropdown-menu{
+            display: none;
+            list-style: none;
+            text-decoration: none;
+            color: black;
+            background-color: white;
+            padding-left: 20px;
+            width: 100%;
+        }
+
+
+        .dropdown:hover .dropdown-menu{
+            display: block;
+
+        }
+
+
+
+        .part1>h1 {
+            margin-top: 20px;
+        }
+
+
+
+
+        .part2 {
+            width: 70%;
+           /* border: 2px solid black;*/
+            position: relative;
+            /* margin: auto; */
+            margin-left: 20%;
+
+        }
+
+
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+        }
+
+        .part21 {
+
+            /* background-image: url("https://www.w3schools.com/w3images/jeans.jpg");
+            background-size: contain;
+            background-repeat: no-repeat; */
+            /* width: 90%; */
+            /* height: 700px; */
+            color: white;
+            border: 2px solid white;
+        }
+
+        .part21 img {
+            width: 100%;
+            height: 700px;
+
+        }
+
+        .part21 h1 {
+            font-size: 64px;
+            font-weight: 400px;
+            position: absolute;
+            top: 150px;
+            left: 35px;
+
+
+        }
+
+        .part21 h2 {
+            font-size: 36px;
+            font-weight: 400;
+            position: absolute;
+            top: 230px;
+            left: 35px;
+        }
+
+        .part21 button {
+            position: absolute;
+            top: 280px;
+            left: 35px;
+            padding: 20px 40px;
+            background-color: black;
+            color: white;
+            border: none;
+        }
+
+        .part21 button:hover {
+            background-color: lightgray;
+        }
+
+        .part22 {
+            width: 100%;
+
+        }
+
+
+
+
+        .list1 {
+            display: flex;
+            gap: 20px;
+        }
+
+        .list1 img {
+            width: 100%;
+            margin: 15px 0px;
+            /* opacity: 0.4; */
+
+        }
+
+        .j{
+            position: relative;
+        }
+
+        #new {
+            width: 13%;
+            border: 2px solid black;
+            background-color: black;
+            color: white;
+            position: absolute;
+            top: 17px;
+
+        }
+
+        .j img{
+            filter: brightness(100%) grayscale(80%);
+        }
+
+        .j button{
+            position: absolute;
+            top: 40%;
+            left: 30%;
+            background-color: black;
+            color: white;
+            padding: 15px 20px;
+            display: none;
+
+        }
+
+        .j:hover button{
+            display: block;
+        } 
+
+
+
+
+
+
+        .part23 {
+            width: 100%;
+            background-color: black;
+            color: white;
+            border: 2px solid black;
+            margin-top: 20px;
+        }
+
+        .part23 h1 {
+            margin: 40px 0px 20px 10px;
+        }
+
+        .part23 p {
+            margin: 0px 0px 10px 10px;
+        }
+
+        .part23 input {
+            width: 97%;
+            margin: 10px 10px;
+            padding: 15px;
+
+        }
+
+
+        .part23 button {
+            color: white;
+            background-color: red;
+            padding: 10px;
+            margin: 10px 0px 30px 10px;
+            border: none;
+        }
+
+        .part23 button:hover {
+            background-color: lightgray;
+        }
+
+        .part24 {
+            width: 100%;
+            background-color: aliceblue;
+            display: flex;
+            /* justify-content: space-around; */
+        }
+
+        .t1 {
+            /* border: 2px solid black; */
+            width: 40%;
+        }
+
+        .t1>h3 {
+            text-align: center;
+            margin: 50px 0px 10px 0px;
+        }
+
+        #ques {
+            text-align: center;
+        }
+
+        .form1 form {
+            width: 80%;
+            display: flex;
+            flex-direction: column;
+
+        }
+
+        .form1 input {
+            width: 100%;
+            /* text-align: center; */
+            padding: 8px;
+            margin: 8px;
+
+        }
+
+        .form1 button {
+            width: 100%;
+            color: white;
+            background-color: black;
+            padding: 10px;
+            margin: 10px;
+            border: none;
+        }
+
+        .form1 button:hover {
+            background-color: lightgray;
+            color: black;
+        }
+
+
+
+
+
+        .t2 {
+            /* border: 2px solid black; */
+            /* margin-top: 50px ; */
+            width: 30%;
+            text-align: center;
+        }
+
+        .t2>h3 {
+            margin-top: 50px;
+        }
+
+
+
+
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            /* text-align: center; */
+            margin: 20px;
+        }
+
+        .links a{
+            /* text-decoration: none; */
+            color: black;
+            margin-top: 10px;
+        }
+
+        .t3 {
+            /* display: flex; */
+            /* flex-direction: column; */
+            width: 30%;
+            /* border: 2px solid black; */
+        }
+
+        .t3 h3:first-child {
+            margin-top: 50px;
+        }
+
+        .t3 p {
+            margin-top: 10px;
+
+        }
+
+        .t3 h3 {
+            margin-top: 20px;
+        }
+
+        .icons{
+            margin-top: 35px;
+        }
+
+        .icons i:hover{
+            color: rgba(0, 0, 0, 0.441);
+        }
+
+        .part25 {
+            width: 100%;
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .part25 a {
+            color: white;
+        }
+
+        .part25 a:hover {
+            color: lightgray;
+
+        }
+
+
+    </style> -->
+
+
+</head>
+
+<body>
+    <div class="container">
+
+
+        <div class="part1">
+
+            <div class="bar">
+                <h1>LOGO</h1>
+
+                 <div class="icon">
+                     <i class="fa-solid fa-bars"></i> 
+                 </div>
+
+            </div>
+
+            <div class="right">
+                <ul>
+                    
+                    <li><a href="">Shirts </a></li>
+                    <li><a href="">Dresses </a></li>
+                    <li class="dropdown">
+                        <a href="">Jeans <i class="fa-solid fa-angle-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="">Skinny</a></li>
+                            <li><a href="">Relaxed</a></li>
+                            <li><a href="">Bootcut</a></li>
+                            <li><a href="">Straight</a></li>
+                        </ul>
+                    
+                    </li>
+                    
+                    <li><a href="">Jackets</a></li>
+                    <li><a href="">Gymwear</a></li>
+                    <li><a href="">Blazer</a></li>
+                    <li id="end"><a href="">Shoes</a></li>
+        
+                    <li ><a href="">Contact</a></li>
+                    <li><a href="">Newsletter</a></li>
+                    <li><a href="">Subscribe</a></li>
+                </ul>
+
+    
+            </div>
+
+        </div>
+
+
+
+
+        <div class="part2">
+            <div class="nav">
+                <h2>JEANS</h2>
+                <div class="icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="part21">
+                <img src="https://www.w3schools.com/w3images/jeans.jpg" alt="">
+                <h1>New arrivals</h1>
+                <h2>COLLECTION 2016</h2>
+                <button>SHOP NOW</button>
+
+            </div>
+
+            <div class="part22">
+                <p>8 items</p>
+                <div class="imgbox">
+                    <div class="list1">
+                        <div class="j">
+                            <img src="https://www.w3schools.com/w3images/jeans1.jpg" alt="">
+                            <p>Ripped Skinny Jeans</p>
+                            <p>$24.99</p>
+    
+                        </div>
+    
+                        <div class="j">
+                            <img src="https://www.w3schools.com/w3images/jeans2.jpg" alt="">
+                            <p>Mega Ripped Jeans</p>
+                            <p>$19.99</p>
+                            <p id="new">New</p>
+                            <button>Buy Now</button>
+    
+                        </div>
+                    </div>
+    
+                    <div class="list1">
+                        <div class="j">
+                            <img src="https://www.w3schools.com/w3images/jeans3.jpg" alt="">
+                            <p>Washed Skinny Jeans</p>
+                            <p>$20.50</p>
+    
+                        </div>
+    
+                        <div class="j">
+                            <img src="https://www.w3schools.com/w3images/jeans4.jpg" alt="">
+                            <p>Vintage Skinny Jeans</p>
+                            <p>$14.99</p>
+    
+                        </div>
+                    </div>
+
+                </div>
+
+
+
+                <div class="imgbox">
+
+                    <div class="list1">
+                        <div class="j">
+                            <img src="https://www.w3schools.com/w3images/jeans2.jpg" alt="">
+                            <p>Mega Ripped Jeans</p>
+                            <p>$19.99</p>
+    
+                        </div>
+                        <div class="j">
+                            <img src="https://www.w3schools.com/w3images/jeans3.jpg" alt="">
+                            <p>Washed Skinny Jeans</p>
+                            <p>$20.50</p>
+    
+                        </div>
+                    </div>
+    
+                    <div class="list1">
+    
+                        <div class="j">
+                            <img src="https://www.w3schools.com/w3images/jeans4.jpg" alt="">
+                            <p>Vintage Skinny Jeans</p>
+                            <p>$14.99</p>
+                            <p id="new">Sale</p>
+                            <button>Buy Now</button>
+    
+                        </div>
+    
+                        <div class="j">
+                            <img src="https://www.w3schools.com/w3images/jeans1.jpg" alt="">
+                            <p>Ripped Skinny Jeans</p>
+                            <p>$24.99</p>
+    
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <div class="part23">
+                <h1>SUBSCRIBE</h1>
+                <p>To get special offers and VIP treatment:</p>
+                <form action="">
+
+                    <input type="email" placeholder="Enter e-mail">
+                    <button>Subscribe</button>
+                </form>
+            </div>
+
+
+            <div class="part24">
+
+
+                <div class="t1">
+                    <h3>Contact</h3>
+                    <p id="ques">Questions? Go ahead.</p>
+                    <div class="form1">
+                        <form action="">
+                            <input type="text" placeholder="Name" required>
+                            <input type="email" placeholder="Email" required>
+                            <input type="text" placeholder="Subject" required>
+                            <input type="text" placeholder="Message" required>
+                            <button>Send</button>
+                        </form>
+                    </div>
+                </div>
+
+
+                <div class="t2">
+                    <h3>About</h3>
+                    <div class="links">
+
+                        <a href="#">About us</a>
+                        <a href="#">We're hiring</a>
+                        <a href="#">Support</a>
+                        <a href="#">Find store</a>
+                        <a href="#">Shipment</a>
+                        <a href="#">Payment</a>
+                        <a href="#">Gift card</a>
+                        <a href="#">Return</a>
+                        <a href="#">Help</a>
+                    </div>
+
+
+
+
+                </div>
+                <div class="t3">
+                    <h3>Store</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> Company Name</p>
+
+                    <p><i class="fa-solid fa-phone"></i> 0044123123</p>
+
+                    <p><i class="fa-solid fa-envelope"></i> ex@mail.com</p>
+
+                    <h3>We accept</h3>
+
+                    <p><i class="fa-brands fa-cc-amex"></i> Amex</p>
+
+                    <p><i class="fa-solid fa-credit-card"></i> Credit Card</p>
+
+                    <div class="icons">
+                        <i class="fa-brands fa-square-facebook"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-linkedin"></i>
+
+                    </div>
+
+
+                </div>
+            </div>
+
+
+            <div class="part25">
+                <h3>Powered by<a href="https://www.w3schools.com/w3css/default.asp" target="_blank"> w3.css</a></h3>
+            </div>
+
+
+
+        </div>
+
+
+    </div>
+
+</body>
+
+</html>
+
+
+<!-- ques? -->
+<!-- are icons block element -->

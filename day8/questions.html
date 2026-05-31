@@ -1,0 +1,155 @@
+<!-- 1) Simple Attribute Selector [src]
+1.	Write a program to apply a red background color to all elements that have a src attribute. 
+2.	Write a program to select all img tags with a src attribute and add a black border. 
+2) Exact Value Selector [class="red"]
+1.	Write a program to change the background color of the element whose class is exactly "red". 
+2.	Write a program to give only class="red" elements a blue border. 
+3) Content Word Selector [class~="red"]
+1.	Write a program to style all elements whose class list contains the word "red". 
+2.	Write a program to apply a yellow background to every element that has "red" as one class name. 
+4) Starts With Selector [class^="red"]
+1.	Write a program to select all elements whose class starts with "red" and make them pink. 
+2.	Write a program to add a green border to all elements whose class value begins with "red". 
+5) Ends With Selector [class$="red"]
+1.	Write a program to select all elements whose class ends with "red" and change their background color. 
+2.	Write a program to make all elements whose class ends with "red" bold. 
+6) Contains Substring Selector [class*="red"]
+1.	Write a program to select all elements whose class contains "red" anywhere and make them orange. 
+2.	Write a program to apply a 3px solid border to all elements whose class value contains "red". 
+7) Hover Selector div:hover
+1.	Write a program to change the background color of a div when the mouse is placed over it. 
+2.	Write a program to increase the font size of a div on hover.  -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="">
+    <title>Document</title>
+
+    <style>
+        /* Simple attribute selector */
+
+        /* 1,2 */
+        [src]{
+            background-color: red;
+            color: blue;
+            margin-top: 10px;
+            border: 2px solid black;
+            
+        }
+
+        /* Exact value selector */
+
+        /* 3,4 */
+         
+
+        /* [class="red"]{
+            background-color: red;
+            width: 100px;
+            height: 100px;
+            border: 2px solid blue;
+        } */
+
+        /* 5,6 */
+
+        /* [class~="red"]{
+            margin-top: 5px;
+            background-color: yellow;
+            font-weight: 900;
+            font-size: 40px;
+        } */
+
+        /* 7,8 */
+        /* [class^="red"]{
+            background-color: pink;
+            border: 2px solid green;
+            margin-top: 5px;
+
+        } */
+
+        /* 9,10 */
+        /* [class$="red"]{
+            background-color: orange;
+            font-weight: bold;
+
+        } */
+
+        /* 11,12 */
+        /* [class*="red"]{
+            background-color: orange;
+            border: 3px solid black;
+
+        } */
+        
+
+
+        /* 13,14 */
+        div:hover{
+            background-color: aquamarine;
+            font-size: 25px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <!-- 1,2 -->
+    <img src="" alt="Nature image">
+
+    <video src=""></video>
+
+    <!-- 3 -->
+
+    <div class="red">
+        Hello Bhai
+    </div>
+
+    <div class="alos aqua">
+        hello Bhai
+
+    </div>
+    <!-- 4 -->
+
+    <div class="pred">
+        Normal
+
+    </div>
+
+    <!-- 5 ,6-->
+     <div class="red blue">
+        Hello id is 123
+     </div>
+
+     <div class="red aqua">
+        This is network676
+     </div>
+
+     <div class="redblueaqua">
+        Kindly cooperate
+     </div>
+
+     <div class="redkredkredk">
+        hiii
+     </div>
+     
+     <div class="blueredaquared">
+        Bye
+     </div>
+     <div class="blueaquared">
+        GoodBye
+     </div>
+
+     <!-- 7 -->
+
+     
+
+
+
+
+
+    
+</body>
+</html>

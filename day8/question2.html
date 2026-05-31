@@ -1,0 +1,75 @@
+<!-- 8) Div Styling
+1.	Write a program to create 6 div boxes with the same width, height, and border. 
+2.	Write a program to give all div elements a top margin of 20px. 
+9) Practice Using Given Class Names
+1.	Write a program to style only the div with class "red blue". 
+2.	Write a program to style the div with class "blue red green" using a selector. 
+10) Extra Mixed Practice
+1.	Write a program to compare [class="red"] and [class~="red"] by applying different colors. 
+2.	Write a program to compare [class^="red"] and [class*="red"] using your given div elements. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            width: 90px;
+            height: 90px;
+            border: 2px solid black;
+            margin-top: 20px;
+        }
+        /* 15,16 */
+
+        .red::first-line{
+            background-color: red;
+            font-size: 23px;
+
+        }
+        /* [class="red blue"]{
+            background-color: aquamarine;
+        } */
+
+        
+
+        /* [class="blue red green"]{
+            background-color: aqua;
+        } */
+
+        /* 19,20 */
+
+        /* [class="red"]{
+            background-color: blue;
+
+        } */
+
+        /* [class~="red"]{
+            background-color: bisque;
+        } */
+
+        /* [class^="red"]{
+            background-color: violet;
+        } */
+
+        [class*="red"]{
+            background-color: lightgreen;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="red blue">Lorem ipsum dolor sit amet..</div>
+
+    <div class="blue red green">Lorem, ipsum dolor.</div>
+
+    <div class="redbluesafron"></div>
+    <div class="red"></div>
+    <div class="red safron"></div>
+    <div class="safron red"></div>
+
+
+    
+</body>
+</html>

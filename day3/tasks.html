@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        /* Universal selector- for every elemnts inb html we can reset margin and padding */
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        table{
+            /* margin: 20px;
+            padding: 45px;
+            background-color: rgb(218, 249, 249); */
+        }
+        th{
+            /* padding: 22px; */
+        }
+
+        td{
+            /* padding: 10px; */
+        }
+        table,th,td{
+            border: 2px solid rgb(46, 43, 194);
+
+            /* We use border colloapse to remove unnecessary parts and merge in a single border */
+            border-collapse: collapse;
+
+            background-color: aquamarine;
+            padding: 20px;
+            margin: auto;
+            /*in this part auto makes elemnt position center from horizontally */
+            
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>Sno.</th>
+            <th>Name</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Parth</td>
+            <td>9</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Aarav</td>
+            <td>8</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Jack</td>
+            <td>7</td>
+        </tr>
+        
+    </table>
+    
+</body>
+</html>

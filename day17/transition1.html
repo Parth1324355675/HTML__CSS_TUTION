@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 90px;
+            height: 90px;
+            background-color: red;
+            transition: translate;
+            transition-duration: 2s;
+            transition-timing-function: ease-in;
+
+        }
+        .box1 {
+            width: 90px;
+            height: 90px;
+            background-color: rgb(38, 0, 255);
+
+            transition: translate;
+
+            transition-duration: 2s;
+            
+            transition-timing-function: linear ;
+            /* transition-timing-function: ease; */
+            transition-timing-function: ease-in;
+            /* transition-timing-function: ease-out; */
+            /* transition-timing-function: ease-in-out; */
+
+        }
+
+        .active:hover {
+            translate: 200px 200px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box active"></div>
+    <div class="box1 active"></div>
+
+</body>
+
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <style>
+        /* *{
+            margin: 0px;
+            padding: 0px;
+        } */
+        .container{
+            background-color: greenyellow;
+            width: 500px;
+            height: 850px;
+            border: 2px solid black;
+            margin: auto;
+            margin-top: 15px;
+        }
+
+
+        .container h3{
+            margin-left:15px;
+
+        }
+        .box1{
+            border: 2px solid white;
+            margin: 10px;
+            padding: 10px;
+        }
+
+
+        /* #name1,#mail,#mobile,#addr,#post,#countr{
+            margin-left: 40px;
+            padding-left: 70px;
+        }
+        
+
+
+        #card,#cnum,#code,#cname{
+            padding-left: 70px;
+            margin-left: 40px;
+            
+        } */
+
+        input{
+            padding-left: 70px;
+            margin-left: 40px;
+
+        }
+
+        textarea{
+            padding-left: 70px;
+            margin-left: 40px;
+            
+        }
+
+
+
+ 
+        .button{
+            text-align: center;
+        }
+
+        button{
+            text-align: center;
+            color: white;
+            background-color: black;
+            padding: 10px 34px ;
+            border-radius: 20px;
+
+        }
+      
+        
+        
+        
+    </style>
+</head>
+<body>
+        <div class="container">
+            <div class="main">
+                <h3>Step1:Your details</h3>
+                <form >
+
+                    <div class="box1">
+                        <label for="name1">Name</label>
+                        <input id="name1" type="text">
+                    </div>
+                    
+                    <div class="box1">
+                        <label for="mail">Email</label>
+                        <input id="mail" type="text">
+                    </div>
+                    
+                    <div class="box1">
+                        <label for="mobile">Phone</label>
+                        <input id="mobile" type="text">
+                    </div>
+                    
+                    <h3>Step2:Delivery Address</h3>
+                    
+                    <div class="box1">
+                        <label for="addr">Address</label>
+                        <textarea  id="addr" rows="4" columns="3"></textarea>
+                        
+                    </div>
+                    
+                    <div class="box1">
+                        <label for="post">Postcode</label>
+                        <input id="post" type="text">
+                        
+                    </div>
+                    <div class="box1">
+                        <label for="countr">Country</label>
+                        <input id="countr" type="text">
+                        
+                    </div>
+                    
+                    
+                    
+                    <h3>Step3 Card Type</h3>
+                    
+                    <div class="box1">
+                        <p>Card Type</p>
+                        <input id="card" type="radio" name="card">
+                        <label for="card">VISA</label>
+                        <input id="card" type="radio" name="card">
+                        <label for="card">AmEx</label>
+                        <input id="card" type="radio" name="card">
+                        <label for="card">MasterCard</label>
+                        
+                    </div>
+                    <div class="box1">
+                        <label for="cnum">Card Number</label>
+                        <input id="cnum" type="text">
+                        
+                    </div>
+                    <div class="box1">
+                        <label for="code">Security Code</label>
+                        <input id="code" type="text">
+                        
+                    </div>
+                    <div class="box1">
+                        <label for="cname">Name on Card</label>
+                        <input id="cname" type="text">
+                        
+                    </div>
+                </div>
+                    <div class="button">
+                        
+                        
+                        <button>Buy It!</button>
+                        
+                    </div>       
+                </div>
+                </form>
+                
+            
+
+         
+    
+</body>
+</html>

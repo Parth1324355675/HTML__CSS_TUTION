@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        .container{
+            background-image: url("https://images.unsplash.com/photo-1559925393-8be0ec4767c8?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8");
+            background-size: cover;
+            background-repeat: no-repeat;
+            height: 600px;
+            width: 100%;
+            position: relative;
+        }
+        .part1{
+            border: 2px solid black;
+            padding: 20px;
+            width: 100%;
+            background-color: black;
+            position: fixed;
+            z-index: 1;
+            
+
+        }
+        .part1 a{
+            text-decoration: none;
+            padding: 20px 60px;
+            margin: 0px 100px;
+            color: white;
+
+        }
+        .part1 a:hover{
+            background-color: gray;
+            /* padding: 20px; */
+        }
+        .info{
+            border: 2px solid black;
+            background-color: black;
+            color: white;
+            height: 30px;
+            width: 160px;
+            position: absolute;
+            left: 70px;
+            top: 520px;
+            padding: 10px;
+        }
+
+        .cafe{
+            color: white;
+            width: 100%;
+            position: absolute;
+            text-align: center;
+            margin-top: 200px;
+            font-size: 30px;
+            z-index: 0;
+
+
+        }
+
+        .part2,.part3,.part4,.part5{
+            border: 2px solid white;
+            width: 40%;
+            margin: auto;
+        }
+
+        #imag{
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        .heading1{
+            background-color: black;
+            width: 30%;
+            color: white;
+            border: 2px solid black;
+            text-align: center;
+            margin: auto;
+            margin-top: 30px;
+            margin-bottom: 60px;
+        }
+
+        .part2 p{
+            margin-top: 30px;
+            
+
+        }
+
+        .part5 p{
+            margin-top: 30px;
+
+        }
+
+
+
+
+        .box{
+            border: 2px solid black;
+            /* display: inline; */
+        }
+        .box1 h3{
+            display: inline;
+            padding: 0px 130px;
+            /* margin-right: 200px; */
+            
+        }
+        .box1 :first-child{
+            background-color: lightgray;
+        }
+
+        .box1 h3:hover{
+            background-color: lightgrey;
+        }
+
+        .box2 h3{
+            margin-top: 40px;
+            margin-left: 10px;
+        }
+        .box2 p{
+            margin-left: 10px;
+            margin-top: 10px;
+        }
+
+        #last{
+            margin-bottom: 50px;
+        }
+
+
+        .form input{
+            width: 100%;
+            margin-top: 30px;
+            padding: 20px 10px;
+        }
+
+
+        #buttons{
+            background-color: black;
+            color: white;
+            border: 2px solid black;
+            margin-top: 20px;
+            padding: 15px;
+        }
+
+        .part6{
+            background-color: aliceblue;
+            text-align: center;
+            font-weight: 100;
+            margin-top: 50px;
+            padding: 100px;
+            font-size: 20px;
+        }
+        .part6 a{
+            /* text-decoration: none; */
+            color: black;
+
+        }
+
+
+
+
+        
+    
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="part1">
+            
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Menu</a>
+                <a href="#">WHERE</a>
+            
+        </div>
+
+        <div class="cafe">
+            <h1>the</h1>
+            <h1 >Cafe</h1>
+
+        </div>
+        <div class="info">
+
+            <p >Open from 6am to 5pm</p>
+        </div>
+            
+    </div>
+        <div class="part2">
+            <div class="heading1">
+
+                <h3>ABOUT THE CAFE</h3>
+            </div>
+            <p>The Cafe was founded in blabla by Mr. Smith in lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+
+            <p>In addition to our full espresso and brew bar menu, we serve fresh made-to-order breakfast and lunch sandwiches, as well as a selection of sides and salads and other good stuff.</p>
+
+            <p>"Use products from nature for what it's worth - but never too early, nor too late." Fresh is the new sweet.</p>
+
+            <p>Chef, Coffeeist and Owner: Liam Brown</p>
+
+
+            <img id="imag" src="https://www.w3schools.com/w3images/coffeeshop.jpg" alt="">
+
+
+            <p><b>Opening hours:</b> everyday from 6am to 5pm.</p>
+            <p><b>Address:</b> 15 Adr street, 5015, NY</p>
+        </div>
+
+
+
+        <div class="part3">
+            <div class="heading1">
+                <h3>THE MENU</h3>
+            </div>
+
+            <div class="box">
+                <div class="box1">
+                    <h3 id="eat">Eat</h3>
+                    <h3 id="drink">Drink</h3>
+                </div>
+                <hr>
+                <div class="box2">
+                    <h3>Bread Basket</h3>
+                    <p>Assortment of fresh baked fruit breads and muffins 5.50</p>
+    
+                </div>
+                <div class="box2">
+                    <h3>Honey Almond Granola with Fruits</h3>
+                    <p>Natural cereal of honey toasted oats, raisins, almonds and dates 7.00</p>
+                </div>
+                <div class="box2">
+                    <h3>Belgian Waffle</h3>
+                    <p>Vanilla flavored batter with malted flour 7.50</p>
+                </div>
+
+                <div class="box2">
+                    <h3>Scrambled eggs</h3>
+                    <p>Scrambled eggs, roasted red pepper and garlic, with green onions 7.50</p>
+
+
+                </div>
+
+                <div class="box2">
+                    <h3>Blueberry Pancakes</h3>
+                    <p id="last">With syrup, butter and lots of berries 8.50</p>
+
+                </div>
+                
+                
+                
+                
+            </div>
+
+            <img id="imag" src="https://www.w3schools.com/w3images/coffeehouse2.jpg" alt="">
+            
+        </div>
+
+
+        <div class="part4">
+            <div class="heading1">
+                <h3>WHERE TO FIND US</h3>
+            </div>
+            <p>Find us at some address at some place.</p>
+            <img id="imag" src="https://www.w3schools.com/w3images/map.jpg" alt="">
+            
+        </div>
+
+
+        <div class="part5">
+
+            <p>We offer full-service catering for any event, large or small. We understand your needs and we will cater the food to satisfy the biggerst criteria of them all, both look and taste.</p>
+            <p> a table, ask for today's special or just send us a message:</p>
+
+            <div class="form">
+
+                <form action="">
+                    <input type="text" placeholder="Name">
+                    <input type="text" placeholder="How many people">
+                    <input type="datetime-local" value="2026-04-23T20:00">
+                    <input type="text" placeholder="Message/Special Requirement">
+                    <button id="buttons">SEND MESSAGE</button>
+                </form>
+            </div>
+
+        </div>
+
+        <div class="part6">
+            <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
+        </div>
+    
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .container{
+            margin: 20px;
+           
+        }
+        fieldset{
+            padding: 20px;
+        }
+        .mbottom{
+            margin-top: 10px;
+            margin-bottom: 10px;
+
+        }
+
+        button{
+            margin-bottom: 20px;
+        }
+
+
+
+   
+    </style>
+</head>
+<body>
+    <div class="container">
+        <fieldset>
+            <legend>Employee Details</legend>
+            <label for="firstName">First Name</label>
+            <input id="firstName"type="text" class="mbottom" required>
+    
+            <br>
+    
+            <label for="lastName">Last Name</label>
+            <input id="lastName"type="text" class="mbottom"  required>
+    
+            <br>
+            <input id="male"type="radio" name="gender" class="mbottom" >
+            <label for="male">Male</label>
+            
+            <input id="female"type="radio" name="gender" class="mbottom" >
+            <label for="female">Female</label>
+
+            <br>
+
+            <label for="employee">Employee Id:</label>
+            <input id="employee" type="text" class="mbottom" required>
+            <br>
+
+            <label for="designation">Designation:</label>
+            <input id="designation" type="text" class="mbottom"  required>
+
+            <br>
+
+            <label for="mobile">Phone Number:</label>
+            <input id="mobile" type="text" class="mbottom"  required>
+            <br>
+
+            <button>Submit</button>
+
+        </fieldset>
+
+    </div>
+    
+</body>
+</html>

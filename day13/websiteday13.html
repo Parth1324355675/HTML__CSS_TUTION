@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .nav{
+            border: 2px solid rgba(0, 0, 0, 0.138);
+            color: black;
+            padding: 30px;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            background-color: white;
+            z-index: 1;
+           
+        }
+        .nav a{
+            text-decoration: none;
+            color: black;
+            padding: 10px;
+        }
+
+        .nav a:hover{
+            background-color: lightgray;
+            padding:10px;
+        }
+
+        ul{
+            display: flex;
+            list-style-type: none;
+            /* justify-content: space-between; */
+            gap: 50px;
+
+        }
+       
+
+        .part1{
+            /* border: 2px solid white; */
+            background-image: url("https://c4.wallpaperflare.com/wallpaper/667/630/482/burger-dinner-food-hamburger-wallpaper-preview.jpg");
+            width: 100%;
+            /* height: 100px; */
+            padding: 300px;
+            background-size: cover;
+            background-repeat: no-repeat;
+            z-index: 0;
+        }
+
+
+        .part1 h1{
+            top: 270px;
+            color: white;
+            position: relative;
+            right: 250px;
+
+        }
+
+        #except{
+            color: rgb(117, 117, 117);
+            margin-top: 20px;
+        }
+
+        .part2{
+            display: flex;
+            width: 80%;
+            /* justify-content: space-between; */
+            margin: auto;
+            gap: 40px;
+            margin-top: 80px;
+            border: 2px solid white;
+
+        }
+
+
+        .text1 h1{
+            text-align: center;
+            margin-top: 30px;
+            
+            
+        }
+
+        
+        .text1 h1+p{
+            text-align: center;
+            margin: 30px;
+            font-size: 20px;
+        }
+
+        .text1 p{
+            font-size: 20px;
+        }
+
+        .part3{
+            display: flex;
+            width: 80%;
+            margin: auto;
+            gap: 260px;
+            border: 2px solid white;
+            margin-top: 100px;
+            
+        }
+
+        .part3 h1{
+            text-align: center;
+
+
+        }
+
+        .part3 h3{
+            margin-top: 40px;
+        }
+
+        .part3 p{
+            margin-top: 30px;
+        }
+
+        .part4{
+            width: 80%;
+            margin: auto;
+            margin-top: 200px;
+            border: 2px solid white;
+        }
+
+        .part4 h1{
+            margin-bottom: 30px;
+        }
+
+        .part4 p{
+            margin-bottom: 20px;
+        }
+
+        #catering{
+            color: rgb(96, 125, 139);
+        }
+
+        input{
+            width: 100%;
+            margin-top: 30px;
+            padding: 20px;
+            border: none;
+            border-bottom: 2px solid lightgray;
+
+        }
+
+        button{
+            padding: 20px;
+            margin-top: 20px;
+            background-color: lightgray;
+            border: none;
+        }
+
+        .part5{
+            margin-top: 80px;
+            background-color: lightgray;
+            padding: 60px;
+            text-align: center;
+
+        }
+        .part5 a{
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="#gourmet">Gourmet au Catering</a>
+
+        <div>
+            <ul>
+                <li><a href="#about">About</a> </li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+
+
+    <div id="gourmet" class="part1">
+        <h1>Le Catering</h1>
+
+    </div>
+
+    <div class="part2">
+
+
+        <div class="image1">
+            <img src="https://www.w3schools.com/w3images/tablesetting2.jpg" alt="">
+
+        </div>
+
+        <div id="about"class="text1">
+            <h1>About Catering</h1>
+            <p>Tradition since 1889</p>
+            <p>The Catering was founded in blabla by Mr. Smith in lorem ipsum dolor sit amet, consectetur adipiscing elit consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute iruredolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.We only use seasonal ingredients.</p>
+
+            <p id="except">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod temporincididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+
+        </div>
+
+    </div>
+
+    <div id="menu" class="part3">
+        <div class="text2">
+            <h1>Our Menu</h1>
+            <h3>Bread Basket</h3>
+            <p>Assortment of fresh baked fruit breads and muffins 5.50</p>
+    
+            <h3>Honey Almond Granola with Fruits</h3>
+            <p>Natural cereal of honey toasted oats, raisins, almonds and dates 7.00</p>
+    
+    
+            <h3>Belgian Waffle</h3>
+            <p>Vanilla flavored batter with malted flour 7.50</p>
+    
+    
+            <h3>Scrambled eggs</h3>
+            <p>Scrambled eggs, roasted red pepper and garlic, with green onions 7.50</p>
+    
+    
+            <h3>Blueberry Pancakes</h3>
+            <p>With syrup, butter and lots of berries 8.50</p>
+
+        </div>
+
+        <div class="image2">
+            <img src="https://www.w3schools.com/w3images/tablesetting.jpg" alt="">
+        </div>
+    </div>
+
+    <div id="contact" class="part4">
+        <h1>Contact</h1>
+        <p>We offer full-service catering for any event, large or small. We understand your needs and we will cater the food to satisfy the biggerst criteria of them all, both look and taste. Do not hesitate to contact us.</p>
+
+        <p id="catering">Catering Service, 42nd Living St, 43043 New York, NY</p>
+
+        <p>You can also contact us by phone 00553123-2323 or email catering@catering.com, or you can send us a message here:</p>
+
+        <form action="">
+            <input type="text" placeholder="Name">
+            <input type="text" placeholder="How many people">
+            <input type="datetime-local" value="2020-11-16T20:00">
+            <input type="text" placeholder="Message/Special Requirements">
+            <button>SEND MESSAGE</button>
+        </form>
+    </div>
+
+    <div class="part5">
+        <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp">w3.css</a></p>
+    </div>
+
+
+    
+</body>
+</html>

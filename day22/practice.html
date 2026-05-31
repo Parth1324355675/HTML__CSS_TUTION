@@ -1,0 +1,153 @@
+<!-- ### WAP Questions
+
+1. WAP to move a box using `transform: translate()`.
+2. WAP to rotate a box using `transform: rotate()`.
+3. WAP to zoom a box using `transform: scale()`.
+4. WAP to skew a box using `transform: skew()`.
+5. WAP to hide extra text using `overflow: hidden`.
+6. WAP to add scroll using `overflow: scroll`.
+7. WAP to create horizontal scroll using `overflow-x`.
+8. WAP to stop text wrapping using `white-space: nowrap`.
+9. WAP to fit image inside box using `object-fit: cover`.
+10. WAP to show full image inside box using `object-fit: contain`. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width: 150px;
+            height: 150px;
+            background-color: red;
+        }
+        
+        .box:hover{
+            /* transform: translate(100px,100px); */
+            /* transform: translateX(100px); */
+            /* transform: translateY(100px); */
+            /* transform: translateZ(100px); */
+
+            /* transform: rotate(360deg); */
+            /* transform: rotateX(60deg); */
+            /* transform: rotateY(60deg); */
+
+            transition-duration: 2s ;
+
+
+            /* transform: scale(2); */
+            /* transform: scaleX(2); */
+            /* transform: scaleY(2); */
+            /* transform: scaleZ(2); */
+
+            /* transform: skew(20deg); */
+            /* transform: skewX(20deg); */
+            /* transform: skewY(20deg); */
+
+        }
+
+        .over{
+            margin-top: 100px;
+            height: 300px;
+            width: 300px;
+            border: 2px solid black;
+            white-space: nowrap;
+            /* overflow: hidden; */
+
+            /* overflow: scroll; */
+
+
+            /* overflow-x: scroll; */
+            /* overflow-y: hidden; */
+            
+        }
+
+        .image{
+            width: 600px;
+            height: 600px;
+            border: 2px solid green;
+
+        }
+
+        .image img{
+            margin-top: 130px;
+            width: 300px;
+            height: 300px;
+            border: 2px solid purple;
+            object-fit: contain;
+            object-fit: cover;
+            object-fit: fill;
+            opacity: 0.6;
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="box">
+
+    </div>
+
+    <!-- <div class="over">
+        <h1>hello this is Parth.hiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+        <h1>hello this is Parth</h1>
+
+    </div> -->
+
+    
+    <div class="image">
+        <img src="https://www.w3schools.com/w3images/mac.jpg" alt="">
+    </div>
+</body>
+</html>

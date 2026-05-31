@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <style>
+        body{
+            background-color: orange;
+        }
+        .container{
+            border: 2px solid black;
+            width: 300px;
+            margin: auto;
+            margin-top: 120px;
+            /* text-align: center; */
+            background-color: white;
+        }
+        h2{
+            text-align: center;
+        }
+        .main{
+            margin: 10px;
+
+        }
+        input{
+            margin-bottom: 10px;
+        }
+        .button{
+            text-align: center;
+            margin: 30px;
+        }
+        
+
+        button{
+            color: white;
+            background-color: red;
+            padding: 8px 90px;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Contact Us</h2>
+        <hr>
+        <div class="main">
+                <form >
+                <label for="name">UserName</label>
+                <br>
+                <input id="name"type="text" placeholder="Enter user name" required>
+                <br>
+                <label for="mail">Email</label>
+                <br>
+                <input id="mail" type="email" placeholder="Enter mail-id" required>
+                <br>
+                <label for="password">Password</label>
+                <br>
+                <input type="password" placeholder="password" id="password" required>
+                <br>
+                <label for="cpassword">Confirm Password</label>
+                <br>
+                <input type="cpassword"  id="password" placeholder="Confirm password" required>
+                
+                <div class="button">
+                    <button>Submit</button>
+                </div>
+                
+            </form>
+        </div>
+
+
+        
+
+    </div>
+    
+</body>
+</html>
